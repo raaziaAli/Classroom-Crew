@@ -2,7 +2,7 @@
 
 This folder is a ready-made iPhone and iPad app project. The app itself is in `www/` and the Xcode project is in `ios/`. It runs fully offline: no accounts, no servers, no tracking. Every class is saved only on the device it's used on.
 
-The first time the app opens, it offers three choices: **Try the demo class** (16 example students, groups, partner history, projects, rubrics and self-ratings, with a Reset demo button and nothing saved), **Set up my own class**, or **Start from the sample class**.
+The first time the app opens, it offers three choices: **Try the demo class** (16 example students with character avatars and symbols, constellation groups with role badges and table signs, partner history, projects, rubrics and self-ratings, with a Reset demo button and nothing saved), **Set up my own class**, or **Start from the sample class**.
 
 ## What you need
 
