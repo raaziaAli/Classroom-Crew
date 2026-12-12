@@ -2,6 +2,8 @@
   "appId": "com.example.classroomcrews",
   "appName": "Classroom Crews",
   "webDir": "www",
-  "ios": { "contentInset": "never", "backgroundColor": "#ffd23f" },
-  "plugins": { "SplashScreen": { "launchShowDuration": 800, "backgroundColor": "#ffd23f", "showSpinner": false } }
+  "ios": {
+    "contentInset": "never",
+    "backgroundColor": "#ffd23f"
+  }
 }

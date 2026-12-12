@@ -7,20 +7,18 @@ The first time the app opens, it offers three choices: **Try the demo class** (1
 ## What you need
 
 - A Mac with **Xcode 26 or newer** (free from the Mac App Store).
-- **Node.js 24 or newer** (from nodejs.org). The Capacitor 9 tools used here need it.
+- **Node.js 24 or newer** (from nodejs.org), only for changing the app later. You don't need it to open, run or publish this version.
 - An **Apple Developer Program** membership to publish (currently US$99 a year, at developer.apple.com/programs). You can test on your own iPhone with a free Apple ID before paying.
 
 ## Step 1. Open the project on your Mac
 
-1. Unzip `classroom-crews-app.zip` somewhere easy, such as your Desktop.
-2. Open Terminal, go to the folder and install the tools:
-   ```
-   cd ~/Desktop/classroom-crews-app
-   npm install
-   npx cap sync ios
-   npx cap open ios
-   ```
-3. Xcode opens the project. Wait for it to finish fetching packages, shown in the top bar.
+No Terminal is needed to open and run the app.
+
+1. On the GitHub page, click the green **Code** button, then **Download ZIP**.
+2. Double-click the downloaded zip in your Downloads folder to unzip it. You get a folder called **Classroom-Crew-main**.
+3. Open Xcode. On the welcome window, click **Open Existing Project…** (or choose File, then Open).
+4. Go to **Downloads, then Classroom-Crew-main, then ios, then App**, select **App.xcodeproj**, and click **Open**.
+5. Wait a minute while Xcode prepares the project. The progress shows in the bar at the top of the window.
 
 ## Step 2. Try it in the simulator and on your phone
 
@@ -29,7 +27,7 @@ The first time the app opens, it offers three choices: **Try the demo class** (1
 
 ## Step 3. Make the app yours
 
-1. **App ID.** In `capacitor.config.json`, change `com.example.classroomcrews` to your own reverse-domain ID, such as `com.yourname.classroomcrews`. In Xcode, set the same value as the *Bundle Identifier* under *Signing & Capabilities*. Then run `npx cap sync ios`.
+1. **App ID.** In `capacitor.config.json`, change `com.example.classroomcrews` to your own reverse-domain ID, such as `com.yourname.classroomcrews`. In Xcode, set the same value as the *Bundle Identifier* under *Signing & Capabilities*. Then run `npm install` and `npx cap sync ios` in Terminal from the project folder.
 2. **Name.** The home-screen name is "Classroom Crews". To change it, edit `appName` in `capacitor.config.json` and *Display Name* in Xcode.
 3. **Icon and splash.** These are already made from `assets/icon.png` and `assets/splash.png`. If you replace those images, run `npm run assets` to regenerate every size.
 4. **Version.** In Xcode, under *General*, set *Version* (for example 1.0) and *Build* (1, 2, 3 and so on for each upload).
@@ -56,7 +54,7 @@ The first time the app opens, it offers three choices: **Try the demo class** (1
 ## Updating the app later
 
 1. Edit `www/index.html`. It's the whole app in one file.
-2. Run `npx cap sync ios`.
+2. In Terminal, from the project folder, run `npm install` once (it needs Node.js 24 or newer), then `npx cap sync ios`. This copies your change into the iOS project.
 3. In Xcode, raise the *Build* number, archive, and upload again (Step 5).
 
 ## Good to know
