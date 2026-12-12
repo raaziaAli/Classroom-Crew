@@ -69,6 +69,10 @@ https://raaziaali.github.io/Classroom-Crew/privacy.html
 
 Data Not Collected
 
+## Price
+
+Free (Pricing and Availability, then Price: USD 0.00 Free). No in-app purchases.
+
 ## Category
 
 Primary: Education. Secondary (optional): Productivity.
