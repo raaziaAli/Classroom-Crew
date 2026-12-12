@@ -1,0 +1,10 @@
+{
+	"appId": "com.example.classroomcrews",
+	"appName": "Classroom Crews",
+	"webDir": "www",
+	"ios": {
+		"contentInset": "never",
+		"backgroundColor": "#ffd23f"
+	},
+	"packageClassList": []
+}
