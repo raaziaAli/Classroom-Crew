@@ -1,0 +1,22 @@
+{
+  "name": "classroom-crews",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Classroom Crews: points, grouping, projects and rubrics for a class",
+  "scripts": {
+    "sync": "cap sync ios",
+    "open": "cap open ios",
+    "assets": "capacitor-assets generate --ios"
+  },
+  "dependencies": {
+    "@capacitor/core": "^9.2.0",
+    "@capacitor/ios": "^9.2.0",
+    "@capacitor/splash-screen": "^9.0.2",
+    "@fontsource/fredoka": "^5.3.1",
+    "@fontsource/nunito": "^5.3.1"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^4.0.0",
+    "@capacitor/cli": "^9.2.0"
+  }
+}
